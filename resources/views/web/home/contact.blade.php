@@ -75,7 +75,7 @@
                             <hr class="divider_bg m_bottom_25">
                             <p class="second_font m_bottom_15">Al Quoz Elite Tower, Dubai, UAE</p>
                             <ul class="second_font vr_list_type_2 m_bottom_33 m_xs_bottom_30">
-                                <li><i class="fa fa-phone color_dark fs_large"></i>+971 58 58 96 152</li>
+                                <li><i class="fa fa-phone color_dark fs_large"></i>+971 58 58 16 152</li>
                                 <li><i class="fa fa-weixin color_dark fs_large"></i>+971 52 65 47 994</li>
                                 <li class="w_break" data-icon=""><i class="fa fa-envelope color_dark"></i><a href="mailto:#"
                                         class="sc_hover d_inline_b">info@indomegroup.com</a></li>

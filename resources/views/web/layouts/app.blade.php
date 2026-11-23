@@ -68,7 +68,7 @@
 		@yield('modals')
 
 		<!-- Floating WhatsApp Button -->
-		<a href="https://wa.me/971585896152?text=Hello,%20I'm%20interested%20in%20your%20furniture%20collection.%20Could%20you%20please%20share%20more%20details%20and%20pricing?"
+		<a href="https://wa.me/971585816152?text=Hello,%20I'm%20interested%20in%20your%20furniture%20collection.%20Could%20you%20please%20share%20more%20details%20and%20pricing?"
 		class="whatsapp-float"
 		target="_blank"
 		rel="noopener noreferrer"
