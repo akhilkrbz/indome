@@ -231,4 +231,10 @@ class HomeController extends Controller
         // Access response body as array (helper optional)
         // var_dump(ResponseHelper::toArray($response));
     }
+
+
+    public function productsCatalog(Request $request)
+    {
+        return view('web/products/products-catalog');
+    }
 }
