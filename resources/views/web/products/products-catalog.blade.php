@@ -27,7 +27,8 @@
 
 <body>
     <iframe
-        src="{{ asset('products-catalog/indome-furnitures-products.pdf') }}">
+    src="{{ asset('products-catalog/indome-furnitures-products.pdf') }}#view=FitH"
+    style="width:100%; height:100vh; border:0;">
     </iframe>
 </body>
 </html>
