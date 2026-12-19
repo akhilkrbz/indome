@@ -25,7 +25,7 @@
 			color: #fff;
 		}
 	</style>
-	<body class="sticky_menu">
+	<body class="sticky_menu {{ request()->routeIs('home') ? 'home-page' : '' }}">
 		<div id="preloader"></div>
 		 
 		<!--layout-->

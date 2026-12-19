@@ -4,7 +4,8 @@
 
     <!--layerslider-->
     
-    <div class="layerslider" style="width:100%;height:550px;">
+    <section class="home-hero-section">
+    <div class="layerslider home-hero" style="width:100%;height:100vh;">
         <div class="ls-slide" data-ls="transition2d: all;">
             <!--slide image-->
             <img src="{{ asset('web/images/sliders/slide3.jpg') }}" alt="" class="ls-bg">
@@ -21,7 +22,6 @@
                 style="left:0px;font-size:1.428em;top:368px;"
                 data-ls="offsetxin:-100;delayin:700;easingin:easeOutBack;durationin:700;">Explore Collection</a>
         </div>
-
         <div class="ls-slide" data-ls="transition2d: all;">
             <!--slide image-->
             <img src="{{ asset('web/images/sliders/slide4.jpg') }}" alt="" class="ls-bg">
@@ -29,7 +29,7 @@
             <img src="{{ asset('web/images/sliders/slide4.jpg') }}" alt="" class="ls-tn">
             <!--slide layers-->
             <div class="ls-l circle bg_scheme_color color_white slider_label vc_child t_align_c"
-                style="left:207px; top:50px;"
+                style="left:207px; top:110px;"
                 data-ls="scalexin:0.5;offsetxin:0;delayin:200;easingin:easeOutBack;durationin:700;">
                 <div class="d_inline_m second_font" style="line-height:1.8em;">
                     <div class="fs_large">Outdoor</div>
@@ -64,6 +64,15 @@
                 data-ls="offsetxin:0; offsetyin:120;delayin:1100;easingin:easeOutBack;durationin:700;">View Collection</a>
         </div>
     </div>
+    <div class="home-hero-mobile">
+        <img src="{{ asset('web/images/sliders/slide3.jpg') }}" alt="">
+        <div class="home-hero-mobile-content">
+            <p>Outdoor Living Collection</p>
+            <h1>Outdoor Furniture Made for Living</h1>
+            <a href="{{ route('products') }}">Explore Collection</a>
+        </div>
+    </div>
+    </section>
 
 
     <!--main content-->
